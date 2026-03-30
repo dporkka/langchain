@@ -107,7 +107,7 @@ typing = [
 dev = [
     "jupyter<2.0.0,>=1.0.0",
     "playwright<2.0.0,>=1.28.0",
-    "setuptools<68.0.0,>=67.6.1",
+    "setuptools>=67.6.1,<79.0.0",
     "langchain-core",
     "langchain-text-splitters",
 ]
