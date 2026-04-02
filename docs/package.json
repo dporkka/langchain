@@ -30,7 +30,7 @@
     "@mdx-js/react": "^3",
     "@supabase/supabase-js": "^2.39.7",
     "clsx": "^1.2.1",
-    "cookie": "^0.6.0",
+    "cookie": "^0.7.0",
     "isomorphic-dompurify": "^2.7.0",
     "json-loader": "^0.5.7",
     "prism-react-renderer": "^2.1.0",
@@ -40,7 +40,7 @@
     "react-dom": "^18",
     "typescript": "^5.2.2",
     "uuid": "^9.0.0",
-    "webpack": "^5.75.0"
+    "webpack": "^5.104.1"
   },
   "devDependencies": {
     "@babel/eslint-parser": "^7.18.2",
