@@ -40,7 +40,7 @@ test = [
 codespell = ["codespell<3.0.0,>=2.2.0"]
 lint = ["ruff<0.13,>=0.12.9"]
 dev = ["langchain-core"]
-test_integration = ["requests<3.0.0,>=2.32.3", "langchain-core"]
+test_integration = ["requests>=2.32.5,<3.0.0", "langchain-core"]
 typing = [
     "mypy<2.0,>=1.17.1",
     "types-requests>=2.31.0",
